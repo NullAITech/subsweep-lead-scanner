@@ -6,7 +6,7 @@
 
 **Zero-dependency Python 3.8+ OSINT subdomain enumerator, dangling CNAME takeover detector, TCP service banner prober, HTTP technology fingerprinter, SPF/DMARC/DKIM email security auditor, business contact harvester, and MCP server.**
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/subsweep-lead-scanner](https://zoth.nullai.tech/tools/subsweep-lead-scanner)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/subsweep-lead-scanner](https://zoth.tech/tools/subsweep-lead-scanner)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8090`
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`)
 - **License**: MIT (100% free and open-source)
@@ -38,7 +38,7 @@ src/subsweep_lead_scanner/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/subsweep-lead-scanner.git
+git clone https://github.com/NullAITech/subsweep-lead-scanner.git
 cd subsweep-lead-scanner
 python3 -m pip install -e ".[dev]"
 
@@ -177,4 +177,4 @@ SubSweep Lead Scanner is 100% free and open-source software with zero paywalls.
 
 ## License & Attribution
 
-MIT License — Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/1nc0gn30/subsweep-lead-scanner](https://github.com/1nc0gn30/subsweep-lead-scanner)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.nullai.tech). See [LICENSE](LICENSE) for full text.
+MIT License — Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/NullAITech/subsweep-lead-scanner](https://github.com/NullAITech/subsweep-lead-scanner)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.tech). See [LICENSE](LICENSE) for full text.
